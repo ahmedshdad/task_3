@@ -1,0 +1,470 @@
+ * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+ 
+ .container{
+  width: 80%;
+  margin: auto;
+ }
+
+
+ :root {
+  --main-color: #8E51FF;
+  --second-color: #F6F4FF;
+   
+}
+ p{
+  line-height:1.5;
+ }
+ .clear{
+  clear: both;
+ }
+  a{
+  text-decoration:none;
+ }
+ ul{
+  list-style: none;
+ }
+ .spacing > * {
+  margin: 15px 0;
+}
+
+.center{
+  text-align: center;
+}
+
+button{
+  cursor: pointer;
+}
+
+
+
+.heading h2 span{
+  color: var(--main-color);
+}
+
+ nav{ 
+  padding: 10px 0;
+  background-color: var(--second-color);
+ }
+
+ .brand  {
+  float: left;
+  width: 40%;
+
+}
+.brand img {
+  width: 50px;
+  float: left;
+   background-color:  var(--main-color);
+   padding: 5px;
+   border-radius: 10px;
+}
+.brand span{
+  padding:10px;
+  display: inline-block;
+  font-size: larger;
+  font-weight: bolder;
+}
+.nav_link{
+  width: 60%;
+  float: right;
+  padding: 10px;
+}
+.nav_link a{
+  color: black;
+  transition: all 0.5s;
+}
+.nav_link a:hover{
+  color:var(--main-color);
+}
+
+.nav_link ul li {
+  float: left;
+  margin: 0 20px;
+}
+.nav_link a {
+  position: relative;
+}
+ 
+  .nav_link a::after {
+    position: absolute;
+  content: " ";
+  background-color: var(--main-color);
+   height: 2px;
+   width: 0%;
+   bottom: -5px;
+   left: 0;
+   transition: all 0.5s;
+ }
+ .nav_link a:hover::after {
+  width: 100%;
+ }
+ .nav_link a.active{
+  color: var(--main-color);
+ }
+ .nav_link a.active::after {
+  width: 100%;
+}
+
+
+/******************* home ************************/
+.home{
+  padding: 30px 0;
+}
+.home_img{
+ 
+float: left;
+ padding: 10px;
+ width: 45%;
+ border: 1px rgb(186, 186, 186) solid;
+ border-radius: 15px;
+ 
+}
+.home_img img{
+  width: 100%;
+  border-radius: 15px;
+  
+}
+.home_img{
+position: relative;
+}
+.home_img small{
+  position: absolute;
+  top: 20px;
+  left: 20px;
+
+  background-color:  var(--main-color);
+  width: fit-content;
+  padding: 5px;
+  border-radius: 20px;
+  color: white;
+}
+
+
+
+
+
+.home_content{
+  
+  float: right;
+  
+  width: 50%;
+  padding:0 20px;
+}
+
+.home_content .spans span{
+  background-color:var(--main-color) ;
+  padding: 5px 10px;
+  border-radius: 20px;
+  color: white;
+}
+
+.text-color{
+  color: var(--main-color);
+}
+.price small{
+  background-color: #FDE5E4 ;
+  color: rgb(218, 52, 52);
+  padding: 3px;
+  border-radius: 10px;
+}
+.price del{
+  margin: 0 10px;
+}
+.price strong{
+  font: bolder;
+  font-size: larger;
+}
+
+.btn-cart{
+background-color: var(--main-color);
+color: white;
+width: 100%;
+padding: 10px;
+ border-radius: 20px;
+ border: none;
+}
+.btn-cart img{
+  width: 20px;
+  display: inline-block;
+  margin-bottom: -5px;
+}
+ .btn-cart p{
+  display: inline-block;
+ }
+ .btn-wishlist{
+  width: 100%;
+   padding: 10px;
+  border-radius: 20px;
+  border: none;
+ }
+.btn-wishlist img{
+  width: 20px; 
+    display: inline-block;
+   margin-bottom: -5px;
+     
+}
+.btn-wishlist p{
+  display: inline-block;   
+}
+.btn-cart,
+.btn-wishlist{
+  transition: all 0.5s;
+}
+.btn-cart:hover,
+.btn-wishlist:hover{
+  transform: scale(1.03);
+}
+
+
+
+
+/********************* setup **********************/
+
+.setup{
+  padding: 30px 0;
+  background-color: var(--second-color);
+}
+.setup .card{
+  padding: 20px;
+  width: 25%;
+  background-color: white;
+border-radius: 20px;
+border: 1px rgb(175, 174, 174) solid;
+}
+ .setup .card strong{
+  font-size: larger;
+}
+.setup .card button{
+  background-color:  var(--main-color);
+  color: white;
+  padding: 5px;
+  border-radius: 20px;
+  border: none;
+  float: right; 
+
+}
+.setup .card img{
+  width: 100%;
+  border-radius: 20px;
+  transition: all 0.5s;
+}
+.setup .card:hover img{
+  transform: scale(1.05);
+}
+ .setup  .card{
+  width: 24%;
+  position: relative; 
+  float: left;
+  margin: 5px;
+}
+
+
+
+.setup  .card-img1 small,
+.setup .card-img2 small,
+.setup .card-img3 small,
+.setup .card-img4 small
+
+{
+  color: white;
+  position: absolute;
+  left: 30px;
+  top: 50px;
+  
+   padding: 5px;
+  border-radius: 20px;
+}
+
+.setup .card-img1 small{
+  background-color:  #00C6A8;
+}
+.setup .card-img2 small{
+  background-color:  #0CC44B;
+}
+.setup .card-img3 small{
+  background-color:  #0AB2E1;
+}
+.setup .card-img4 small{
+  background-color:  #FF6307;
+}
+
+.setup-cards button{
+  border:2px var(--main-color) solid ;
+  color: var(--main-color);
+  padding: 10px 20px;
+  border-radius: 20px;
+  transition: all 0.5s;
+  margin-top: 10px;
+   text-align: center;
+   
+}
+.setup-cards button:hover{
+color:  white;
+background-color: var(--main-color);
+}
+
+
+strong{
+  font-size: larger;
+  font-weight: bolder;
+}
+/* **************** customers ************* */
+.customers{
+  padding: 30px 0;
+}
+.revies{
+   padding: 30px 10px ;
+  width: 30%;
+  border: 2px silver solid;
+  border-radius: 20px;
+  float: left;
+}
+ 
+.revies .stars div{
+  display: inline-block;
+}
+.revies  img{
+  width: 15px;
+    
+}
+.rating img{
+  color: black;
+}
+.rating{
+  
+  padding: 10px 0;
+  border-bottom: 1px silver solid;
+}
+
+
+.parant_precentage{
+  display: inline-block;
+  width: 80%;
+ height: 8px;
+  
+}
+
+.precentage{
+  background-color: yellow ;
+   height: 100%;
+   height: 100%;
+  width: 78%;
+  border-radius: 20px;
+}
+.parant_precentage{
+  background-color:  silver;
+   border-radius: 20px;
+}
+
+.row2 .precentage{
+width: 15%;
+}
+.row3 .precentage{
+width: 5%;
+}
+.row4 .precentage{
+width: 2%;
+}
+.row5 .precentage{
+width: 1%;
+}
+.recommend div{
+  display: inline-block;
+  padding: 10px;
+}
+
+.head .head-left .avater{
+  display: inline-block;
+  margin-right: 15px;
+}
+
+.head .head-left .avater img{
+  width: 60px;
+  height: 60px;
+  border-radius: 100%;
+}
+.head .head-left .star img{
+  width: 10px;
+}
+.persone .card{
+  border: 2px silver solid;
+  
+
+  padding: 25px;
+  border-radius: 20px;
+}
+.persone{
+float: right;
+  width: 65%;
+}
+ 
+.head-left{
+   float: left;
+}
+.head-right{
+  float: right;
+}
+.head-left .name,
+.head-left .name .star
+{
+display: inline-block;
+ 
+}
+.head-right small{
+  background-color: #d5cbea;
+  color: var(--main-color);
+  padding: 5px;
+  border-radius: 20px;
+}
+
+.persone button{
+  background-color: var(--main-color);
+  color: white;
+  padding: 15px;
+  border: none;
+  border-radius: 20px;
+}
+.revies {
+  position: sticky;
+  top: 20px;
+}
+/*  ************** footer ********* */
+footer{
+  padding: 30px 0;
+  color: white;
+  background-color: black;
+}
+footer a{
+  color: rgb(184, 180, 180);
+}
+ footer img {
+  width: 30px; 
+}
+ .f_img{
+  background-color: var(--main-color);
+  display: inline-block;
+  padding: 5px;
+  border-radius: 10px;
+ }
+
+ .dJI{
+  width: 40%;
+   
+  float: left;
+  padding: 20px;
+ }
+ .products ,
+ .support,
+ .company
+ {
+  width: 20%;
+  
+  float: left;
+ } 
+ footer a:hover{
+ color: white;
+ }
